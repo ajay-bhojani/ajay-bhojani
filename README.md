@@ -1,29 +1,104 @@
-# About
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Anek+Gujarati&weight=700&size=38&pause=1000&color=B266FF&center=true&vCenter=true&random=false&width=1000&height=100&lines=Ajay+Bhojani+AB;Founder+of+RoTechX;Creative+Developer;Digital+Strategist" />
+</h1>
 
-### Hi There ! It's Me [Ajay Bhojani AB](http://ajay-bhojani.github.io)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Ajay%20Bhojani%20AB&fontSize=50&color=0:0D1117,30:330066,70:6A0DAD,100:B266FF&fontColor=ffffff"/>
+</p>
 
-- 🔥 Freelancer
-- 🚀 Contributor
-- 👨‍💻 TechnoHolic
-- ✍️ 2D Graphic Designer
-- 🚗 Automobile Engineer
-- 🤝 Happy To Help As Always
-- ![Profile Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/ajay-bhojani/&title=Profile%20Views)
-### Contact me :
-[![Telegram](https://img.shields.io/badge/-AjayBhojaniAB-blue?style=flat-square&logo=telegram&logoColor=white&link=https://www.telegram.dog/AjayBhojaniAB)](https://www.telegram.dog/AjayBhojaniAB)
-[![Twitter](https://img.shields.io/badge/-AjayBhojaniAB-white?style=flat-square&logo=twitter&logoColor=blue&link=https://www.twitter.com/AjayBhojaniAB)](https://www.twitter/AjayBhojaniAB)
-[![Linkedin](https://img.shields.io/badge/-AjayBhojaniAB-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/AjayBhojaniAB)](https://www.linkedin.com/in/AjayBhojaniAB)
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ajay-bhojani&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS"/>
+  <img src="https://img.shields.io/github/followers/ajay-bhojani?style=for-the-badge&color=6A0DAD"/>
+</p>
 
-<details><summary><b>Stats & Trophy</b></summary>
+---
 
-### Trophy
-![Trophy](https://github-profile-trophy.vercel.app/?username=ajay-bhojani&theme=darkhub)
+# ⚡ ABOUT ME
 
-### GitHub Stats :
-![Github Stats](https://github-readme-stats.vercel.app/api?username=ajay-bhojani&show_icons=true&title_color=4195FF&icon_color=7EB7FF&count_private=true&include_all_commits=true&show_icons=true&theme=dark)
+<img align="right" width="320" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
 
-### Top used languages :
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajay-bhojani&layout=compact&theme=dark)
+- 🚀 Founder of RoTechX – Digital Agency
+- 💻 Full Stack Developer
+- 🎨 Creative UI/UX Designer
+- 📈 SEO & Digital Marketing Strategist
+- ⚡ Passionate About Modern Web Experiences
+- 🌍 Helping Businesses Grow Digitally
 
-  </details>
+<br><br><br>
+
+---
+
+# 🌌 TECH STACK
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,php,python,mysql,firebase,cpp,git,github,vscode,figma,photoshop,linux" />
+</p>
+
+---
+
+# 🚀 WHAT I BUILD
+
+| 🌐 Development | 🎨 Creative | 📈 Marketing |
+|---|---|---|
+| Business Websites | UI/UX Design | SEO |
+| Web Apps | Brand Identity | Paid Ads |
+| Landing Pages | Motion Graphics | Growth Strategy |
+| Dashboards | Social Media Designs | Lead Funnels |
+
+---
+
+# 📊 GITHUB STATS
+
+<p align="center">
+
+<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ajay-bhojani&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ajay-bhojani&theme=midnight-purple&hide_border=true&background=0D1117"/>
+
+</p>
+
+<p align="center">
+
+<img width="42%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ajay-bhojani&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117"/>
+
+</p>
+
+---
+
+# 🌍 CONNECT WITH ME
+
+<p align="center">
+
+<a href="https://t.me/AjayBhojaniAB">
+  <img src="https://img.shields.io/badge/Telegram-6A0DAD?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
+<a href="https://twitter.com/AjayBhojaniAB">
+  <img src="https://img.shields.io/badge/Twitter-8A2BE2?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/AjayBhojaniAB">
+  <img src="https://img.shields.io/badge/LinkedIn-B266FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:rotechxoffical@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-330066?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 🧠 CURRENT MISSION
+
+- ⚡ Scaling RoTechX Internationally
+- ⚡ Building AI Powered Solutions
+- ⚡ Creating Premium Digital Brands
+- ⚡ Exploring Automation & AI
+- ⚡ Contributing To Open Source
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:0D1117,30:330066,70:6A0DAD,100:B266FF"/>
+</p>
