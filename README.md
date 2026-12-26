@@ -219,33 +219,23 @@ I believe the best digital work comes from asking better questions.
 
 ## 06 / GITHUB — ENGINEERING IN PUBLIC
 
-<div align="center">
+## GitHub activity
+![Gitometry activity card](https://gitometry.vercel.app/api/card?username=ajay-bhojani&theme=lavender&accent=%237657F6&layout=standard&lang=en&timezone=Asia%2FKolkata)
 
-  <a href="https://github.com/ajay-bhojani">
-    <img
-      src="https://gitshine.com/card/ajay-bhojani?theme=dark"
-      width="100%"
-      alt="Ajay Bhojani GitHub contribution statistics, streak, stars and languages"
-    />
-  </a>
+## GitHub statistics
+![GitHub stats](https://gitometry.vercel.app/api/profile-card?type=stats&username=ajay-bhojani&theme=lavender&accent=%237657F6)
 
-  <br/><br/>
+## Contribution streak
+![GitHub streak](https://gitometry.vercel.app/api/profile-card?type=streak&username=ajay-bhojani&theme=lavender&accent=%237657F6)
 
-  <a href="https://github.com/ajay-bhojani?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_PROJECTS-00C2FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/ajay-bhojani?tab=stars">
-    <img src="https://img.shields.io/badge/OPEN_SOURCE-161B22?style=for-the-badge&logo=github&logoColor=00C2FF" alt="Open source projects"/>
-  </a>
+## Most used languages
+![Top languages](https://gitometry.vercel.app/api/profile-card?type=languages&username=ajay-bhojani&theme=lavender&accent=%237657F6)
 
-  <br/><br/>
+## GitHub trophies
+![GitHub trophies](https://gitometry.vercel.app/api/trophies?username=ajay-bhojani&theme=lavender&accent=%237657F6)
 
-  <sub>
-    BUILDING IN PUBLIC · LEARNING CONTINUOUSLY · SHIPPING IDEAS
-  </sub>
-
-</div>
+---
+*Generated with [Gitometry](https://gitometry.vercel.app/studio).*
 
 ---
 
